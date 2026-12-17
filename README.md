@@ -3,7 +3,7 @@
 Detecting anomalies in sensor data from a high-rack storage system (HRSS), using the
 `HRSS_anomalous_optimized.csv` dataset (19,634 rows, 18 sensor columns + timestamp + label).
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/YNagarajukalimera/hrss-anomaly-detection/blob/main/notebooks/01_eda.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Nagarajukalimera/hrss-anomaly-detection/blob/main/notebooks/01_eda.ipynb)
 
 
 ## Dataset

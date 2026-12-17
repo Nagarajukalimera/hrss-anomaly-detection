@@ -1,6 +1,6 @@
 model,pr_auc_mean,roc_auc_mean,f1_mean,pr_auc_std,roc_auc_std,f1_std
-xgboost,0.476,0.66,0.257,0.292,0.116,0.281
-hist_gradient_boosting,0.443,0.618,0.236,0.326,0.155,0.284
-random_forest,0.426,0.658,0.139,0.271,0.098,0.222
-logistic_regression,0.355,0.535,0.246,0.22,0.058,0.07
+hist_gradient_boosting,0.417,0.628,0.209,0.279,0.125,0.252
+xgboost,0.414,0.641,0.189,0.275,0.119,0.254
+random_forest,0.41,0.658,0.082,0.268,0.083,0.164
+logistic_regression,0.355,0.535,0.246,0.22,0.058,0.069
 baseline_majority,0.306,0.5,0.0,0.21,0.0,0.0
